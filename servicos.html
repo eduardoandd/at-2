@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Simples</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #D9D9D9;
+      color: white;
+      padding: 20px;
+    }
+
+    header nav a {
+      color: #620076;
+      text-decoration: none;
+      margin-right: 20px;
+      font-weight: bold;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 40px;
+      gap: 40px;
+    }
+
+    .column {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 15px;
+    }
+
+    .column img {
+      max-width: 250px;
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .box {
+      background-color: #D9D9D9;
+      color: #620076;
+      padding: 10px 20px;
+      border-radius: 15px;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #620076;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .column img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="column">
+      <h2>Automação</h2>
+      <img src="images/codificao.avif" alt="Imagem 1">
+      <div class="box">Orçamento</div>
+    </div>
+    <div class="column">
+      <h2>Codificação</h2>
+      <img src="images/codificao.avif" alt="Imagem 2">
+      <div class="box">Orçamento</div>
+    </div>
+    <div class="column">
+      <h2>Segurança</h2>
+      <img src="images/seg.jpg" alt="Imagem 3">
+      <div class="box">Orçamento</div>
+    </div>
+  </main>
+
+  <footer>
+  </footer>
+
+</body>
+</html>

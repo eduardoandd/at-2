@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Simples</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #D9D9D9;
+      color: white;
+      padding: 20px;
+    }
+
+    header nav a {
+      color: #620076;
+      text-decoration: none;
+      margin-right: 20px;
+      font-weight: bold;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      gap: 40px;
+    }
+
+    main img {
+      max-width: 400px;
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    main .text {
+      max-width: 500px;
+    }
+
+    footer {
+      background-color: #620076;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      main .text {
+        max-width: 100%;
+      }
+
+      main img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#">Home</a>
+      <a href="servicos.html">Serviços</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="text">
+      
+      <h1>A Neuralis Tech  desenvolve soluções 
+        digitais inteligentes para 
+        impulsionar negócios e simplificar a vida 
+        das pessoas.</h1>
+    </div>
+    <img src="images/home.webp" alt="Imagem ilustrativa">
+  </main>
+
+  <footer>
+    
+  </footer>
+
+</body>
+</html>
